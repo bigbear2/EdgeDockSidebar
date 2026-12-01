@@ -1,0 +1,108 @@
+object frmMain: TfrmMain
+  Left = 354
+  Height = 155
+  Top = 142
+  Width = 409
+  Caption = 'Slide'
+  ClientHeight = 155
+  ClientWidth = 409
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnResize = FormResize
+  OnShow = FormShow
+  object DragBackground: TPanel
+    Left = 0
+    Height = 155
+    Top = 0
+    Width = 409
+    Align = alClient
+    ClientHeight = 155
+    ClientWidth = 409
+    TabOrder = 0
+    object btnFloat: TButton
+      Left = 12
+      Height = 26
+      Top = 12
+      Width = 68
+      Caption = 'Float'
+      TabOrder = 0
+      OnClick = btnFloatClick
+    end
+    object btnLeft: TButton
+      Left = 89
+      Height = 26
+      Top = 12
+      Width = 68
+      Caption = 'Left'
+      TabOrder = 1
+      OnClick = btnLeftClick
+    end
+    object btnRight: TButton
+      Left = 166
+      Height = 26
+      Top = 12
+      Width = 68
+      Caption = 'Right'
+      TabOrder = 2
+      OnClick = btnRightClick
+    end
+    object btnTop: TButton
+      Left = 243
+      Height = 26
+      Top = 12
+      Width = 68
+      Caption = 'Top'
+      TabOrder = 3
+      OnClick = btnTopClick
+    end
+    object btnBottom: TButton
+      Left = 320
+      Height = 26
+      Top = 12
+      Width = 68
+      Caption = 'Bottom'
+      TabOrder = 4
+      OnClick = btnBottomClick
+    end
+    object chkPinned: TCheckBox
+      Left = 12
+      Height = 19
+      Top = 50
+      Width = 140
+      Caption = 'Pinned (Auto-Hide off)'
+      Checked = True
+      State = cbChecked
+      TabOrder = 5
+      OnChange = chkPinnedChange
+    end
+    object btnNextMonitor: TButton
+      Left = 190
+      Height = 26
+      Top = 48
+      Width = 130
+      Caption = 'Next Monitor'
+      TabOrder = 6
+      OnClick = btnNextMonitorClick
+    end
+    object btnClose: TButton
+      Left = 330
+      Height = 26
+      Top = 48
+      Width = 58
+      Caption = 'Close'
+      TabOrder = 7
+      OnClick = btnCloseClick
+    end
+    object lblStatus: TLabel
+      Left = 12
+      Height = 64
+      Top = 80
+      Width = 376
+      AutoSize = False
+      Caption = 'Status'
+      ParentColor = False
+      WordWrap = True
+    end
+  end
+end

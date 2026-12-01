@@ -1,0 +1,5 @@
+/.codegraph/
+/backup/
+/bin/
+/lib/
+*.lps
